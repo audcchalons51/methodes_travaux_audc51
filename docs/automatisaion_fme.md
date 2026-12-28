@@ -33,7 +33,9 @@ C:\Users\aguene\Downloads\FME_projet\EXERCICES\exo_arbre\work
 
 Son exécution permet de lancer automatiquement le traitement FME et de générer les fichiers de sortie attendus.
 
-<img width="1206" height="442" alt="1-pour executer le projet fme par script bash egalement possible automatique telle heure" src="https://github.com/user-attachments/assets/bf3316d1-4ff7-4013-b5a7-6ea45aa55082" />
+![Exécution du script Batch](images/fme_script_bat.png)
+
+*Schéma illustratif : Exécution du script Batch*
 
 
 ## 2. Planification automatique avec le Planificateur de tâches Windows
@@ -72,7 +74,9 @@ que le fichier .fmw existe au bon emplacement
 que le PC est allumé à l’heure prévue
 que la tâche est autorisée à s’exécuter même en arrière-plan
 
-<img width="1480" height="570" alt="2-demarrer l&#39;execution automatique avec planificateur de tache de windows" src="https://github.com/user-attachments/assets/6992a277-5b6c-4614-ac73-f686c6fecf0d" />
+![Planification de la tâche Windows](images/fme_planificateur.png)
+
+*Schéma illustratif : Planification de la tâche Windows*
 
 
 ### Conclusion
@@ -88,11 +92,17 @@ Cette solution correspond à une pratique professionnelle courante en géomatiqu
 
 ## 3. Exemples de projets FME
 
-<img width="1918" height="1040" alt="arbre_secteur" src="https://github.com/user-attachments/assets/a39729ce-53d8-46c3-b6ed-feaef0ba5fa5" />
+![Exemple FME : arbres par secteur](images/fme_arbres_secteur.png)
 
-<img width="1918" height="1036" alt="projet fme" src="https://github.com/user-attachments/assets/b3d771c5-af4d-45d6-8130-fd5de9215824" />
+*Schéma illustratif : Exemple FME : arbres par secteur*
 
-<img width="1919" height="1033" alt="population impactée_projet" src="https://github.com/user-attachments/assets/3c8c6fce-831c-4dff-a9f4-ca4a8502df3b" />
+![Exemple FME : chaîne ETL](images/fme_projet.png)
+
+*Schéma illustratif : Exemple FME : chaîne ETL*
+
+![Exemple FME : population impactée](images/fme_population_impactee.png)
+
+*Schéma illustratif : Exemple FME : population impactée*
 
 
 

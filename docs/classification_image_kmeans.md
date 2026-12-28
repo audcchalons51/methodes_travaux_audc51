@@ -28,10 +28,10 @@ Une fonction dédiée applique un clustering sur les valeurs spectrales :
 - Regroupement en **3 classes**
 - Reconstruction d’un raster classifié
 #### Classification 1999
-<img width="874" height="796" alt="1999" src="https://github.com/user-attachments/assets/6475ecf6-f57e-4462-8e77-9cb37eb78c60" />
+![classification_1999](images/kmeans_classification_1999.png)
 
 #### Classification 2011
-<img width="872" height="797" alt="Capture d’écran 2026-05-04 092740" src="https://github.com/user-attachments/assets/19385473-4af2-4fd2-b943-ca7f510630c4" />
+![classification_2011](images/kmeans_classification_2011.png)
 
 Chaque pixel est assigné à une classe en fonction de sa signature spectrale.
 
@@ -66,9 +66,9 @@ Les centres des classes issus du k-means permettent de tracer les **signatures s
 - Variation de la réflectance selon les bandes  
 
 Ces graphiques facilitent l’interprétation des classes (végétation, eau, sol nu, etc.).
-<img width="1653" height="1421" alt="signatures_1999" src="https://github.com/user-attachments/assets/6ae28cb9-87f1-427d-bbac-bd46bac25875" />
+![signatures_1999](images/kmeans_signatures_1999.png)
 
-<img width="1653" height="1421" alt="signatures_2011" src="https://github.com/user-attachments/assets/abeec0b6-1233-4f82-99f2-ef2c7aef9a08" />
+![signatures_2011](images/kmeans_signatures_2011.png)
 
 ### 7. Visualisation
 

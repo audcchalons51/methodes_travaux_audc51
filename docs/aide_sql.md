@@ -1,11 +1,10 @@
-# 🗄️ Fiche complète PostgreSQL / PostGIS 
+# 🗄️ Fiche complète PostgreSQL / PostGIS
 
 > Aide-mémoire de l'AUDC 51 pour interroger, modifier, sécuriser et sauvegarder une base de données géographique.
 > Chaque requête est expliquée, avec ses pièges, ses variantes et, quand c'est utile, une illustration.
 
 [🔗 Documentation officielle PostgreSQL](https://www.postgresql.org/docs/)  
 [🔗 Documentation officielle PostGIS](https://postgis.net/documentation/)  
-[🔗 Cours IDGEO 2025/2026](https://supports.idgeo.fr/cpgeom/2025-2027/A3-Admin_bdd/co/BDD_PGIS_tables_distantes.html)
 
 ---
 
@@ -32,7 +31,7 @@ Elle a été **réorganisée** pour suivre un fil logique : comprendre les notio
 
 ### Ma démarche pour écrire une requête spatiale
 
-<img width="1920" height="660" alt="sql_demarche" src="https://github.com/user-attachments/assets/1f9ac1a9-e4ea-4905-830e-8b4bf1233a5a" />
+<img width="1920" height="660" alt="sql_demarche" src="/images/1f9ac1a9-e4ea-4905-830e-8b4bf1233a5a.png" />
 
 *Les six étapes à suivre pour une requête fiable. Les sections 3, 15 et 21 détaillent chacune d'elles.*
 
@@ -144,7 +143,7 @@ Une règle simple permet de s'y retrouver :
 
 ### 2.1 Relations spatiales (vrai / faux)
 
-<img width="1920" height="1380" alt="sql_relations_spatiales" src="https://github.com/user-attachments/assets/cbcbd5fc-e812-4d2c-a0bf-94d701ac600a" />
+<img width="1920" height="1380" alt="sql_relations_spatiales" src="/images/cbcbd5fc-e812-4d2c-a0bf-94d701ac600a.png" />
 
 *Les relations spatiales renvoient VRAI ou FAUX. A est en rose, B en bleu.*
 
@@ -161,7 +160,7 @@ Une règle simple permet de s'y retrouver :
 
 ### 2.2 Géotraitements (nouvelle géométrie)
 
-<img width="1920" height="1344" alt="sql_geotraitements" src="https://github.com/user-attachments/assets/63d93bde-d364-43a8-bb44-bb11de43ea40" />
+<img width="1920" height="1344" alt="sql_geotraitements" src="/images/63d93bde-d364-43a8-bb44-bb11de43ea40.png" />
 
 *Les géotraitements renvoient une nouvelle géométrie.*
 
@@ -984,7 +983,7 @@ SELECT pg_size_pretty(pg_database_size(current_database())) AS taille_base;
 ---
 ## 16. Droits, rôles et groupes
 
-<img width="1920" height="1120" alt="sql_roles_droits" src="https://github.com/user-attachments/assets/313a22b1-0d39-4c7a-8257-676ec862472f" />
+<img width="1920" height="1120" alt="sql_roles_droits" src="/images/313a22b1-0d39-4c7a-8257-676ec862472f.png" />
 
 *Les droits sont donnés aux groupes, et les utilisateurs rejoignent les groupes dont ils ont besoin.*
 
@@ -1232,7 +1231,7 @@ host    mabase  lea          10.0.0.15/32       scram-sha-256
 
 ## 17. Sauvegarder et restaurer une base PostgreSQL
 
-<img width="1920" height="800" alt="sql_sauvegarde" src="https://github.com/user-attachments/assets/31ace920-c1ad-48a9-88f9-2f63670caa23" />
+<img width="1920" height="800" alt="sql_sauvegarde" src="/images/31ace920-c1ad-48a9-88f9-2f63670caa23.png" />
 
 *Le circuit complet : on sauvegarde, on conserve plusieurs copies, et on teste régulièrement la restauration.*
 

@@ -1,59 +1,71 @@
-# Documentation technique et méthodologique de l’AUDC51
+<style>
+.slideshow { position: relative; width: 100%; aspect-ratio: 1200 / 330; overflow: hidden; }
+.slideshow img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: fondu 15s infinite; }
+.slideshow img:nth-child(1) { animation-delay: 0s; }
+.slideshow img:nth-child(2) { animation-delay: 5s; }
+.slideshow img:nth-child(3) { animation-delay: 10s; }
+@keyframes fondu {
+  0%   { opacity: 0; }
+  6%   { opacity: 1; }
+  33%  { opacity: 1; }
+  39%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+</style>
 
-<p align="center">
-  <img width="1128" height="191" alt="Agence d'urbanisme du Pays de Châlons-en-Champagne" src="https://github.com/user-attachments/assets/caf61a4a-6e98-49f7-88a2-18da97dbc68f" />
-</p>
+<div class="slideshow">
+  <img src="assets/banniere1.png" alt="Expertise technique">
+  <img src="assets/banniere2.png" alt="Cartographie et analyse spatiale">
+  <img src="assets/banniere3.png" alt="Webmapping et serveurs">
+</div>
 
-<p align="center">
-  <img width="587" height="320" alt="Capture d'écran 2026-10-13 095648" src="https://github.com/user-attachments/assets/6f565214-ca3c-46df-b05f-fba1fa537718" />
-</p>
-
-**Bienvenue sur la plateforme de documentation de l’Agence d’urbanisme et de développement de Châlons-en-Champagne, AUDC51.**
-
-**Cette plateforme présente les méthodes, outils et travaux réalisés ou documentés autour de QGIS, PostgreSQL/PostGIS, Lizmap, OpenLayers, de l’automatisation cartographique et de la gestion des données géographiques.**
+<h1 align="center">Toute la géomatique en un seul endroit : guides, méthodes et retours d'expérience.</h1>
 
 ---
 
-## Tableau de bord des travaux de l'agence
+## Auteur:
 
-[🔗 Portfolio AUDC51](https://audcchalons51.github.io/portfolio-audc51/)
-
-## Coordonnées
+**GUENE Abdou Lahat**  
+Géomaticien - AUDC Châlons-en-Champagne  
 
 <p align="center">
-  📍 <strong>Adresse :</strong> <a href="https://www.google.com/maps/search/?api=1&query=26+rue+Joseph-Marie+Jacquard+51000+Ch%C3%A2lons-en-Champagne" target="_blank">26 rue Joseph-Marie Jacquard, 51000 Châlons-en-Champagne</a>
-  <br>
-  ✉️ <strong>Mail :</strong> <a href="mailto:audcchalons@gmail.com">audcchalons@gmail.com</a>
-  <br>
-  💬 <a href="https://www.audc51.org/contact/" target="_blank">Nous contacter</a>
-  <br>
-  👥 <a href="https://www.audc51.org/lagence/lequipe-technique/" target="_blank">Équipe</a>
+  📍 <strong>Adresse :</strong> <a href="https://www.google.com/maps/search/?api=1&query=26+rue+Joseph-Marie+Jacquard+51000+Ch%C3%A2lons-en-Champagne" target="_blank" rel="noopener">26 rue Joseph-Marie Jacquard, 51000 Châlons-en-Champagne</a>
+</p>
+<p align="center">
+  ✉️ <strong>Mail :</strong> <a href="mailto:guenelahad@gmail.com">guenelahad@gmail.com</a>
 </p>
 
-## Objectifs de la plateforme
+Site développé dans le cadre de l’amélioration continue des outils en géomatique.
+Ce site rassemble l’ensemble des ressources, méthodes et bonnes pratiques utilisées pour la production, la gestion et l’analyse des données géomatiques intéressantes.  
+Il a été conçu pour offrir un cadre clair, structuré et facilement accessible aux agents et partenaires travaillant sur des projets SIG.
 
-Site développé dans le cadre de l’amélioration continue des outils de l’agence.
+## Objectifs du site
 
-Ce site rassemble l’ensemble des ressources, méthodes et bonnes pratiques utilisées pour la production, la gestion et l’analyse des données géomatiques. Il a été conçu pour offrir un cadre clair, structuré et facilement accessible aux agents et partenaires travaillant sur des projets SIG.
-
-- Centraliser les connaissances et les outils, notamment en géomatique.
+- Centraliser les connaissances et outils géomatique.
 - Améliorer l’accès aux données, aux procédures et aux référentiels.
 - Garantir la qualité, la traçabilité et la cohérence des traitements.
 - Faciliter le partage d’informations entre les différents projets.
 - Servir de guide aux nouveaux utilisateurs des outils SIG.
 
-## Sites de l'Agence
+**Autres sites:**
 
-[🔗 Site officiel de l'AUDC51](https://www.audc51.org/)
+[🔗 LinkedIn](https://www.linkedin.com/in/abdouguene/ )  
 
-[🔗 Tableau de bord des travaux cartographiques en lien avec la future base de données](https://audcchalons51.github.io/tableau-de-bord-etudes-carto-audc51/)
+[🔗 RPubs](https://rpubs.com/abdou96 )  
 
-[🔗 Charte cartographique AUDC 51](https://audcchalons51.github.io/charte-cartographie-audc/)
+[🔗 Partage de données avec Chalons 360](https://audc-portail-donnees-supabase.onrender.com)  
 
-[🔗 LinkedIn](https://www.linkedin.com/company/agence-d-urbanisme-de-ch%C3%A2lons-en-champagne-audc/posts/)
+[🔗 Hackathon 2026 - Groupe D Toulouse](https://abdou123-guene.github.io/hackathon_portail/)  
 
-*D’autres rubriques seront ajoutées progressivement : base de données, GDAL, télédétection, traitements Python, métadonnées, etc.*
+## Queleques contenus disponibles
 
-<p align="center">
-  <img width="1200" height="333" alt="Expertise technique : QGIS, ArcGIS, webmapping, serveur - CartoExpert" src="https://github.com/user-attachments/assets/0dc750dc-c27c-45fd-87a3-da3f37b33c5a" />
-</p>
+Le site s’organise en différentes thématiques essentielles :
+
+- **Accueil** - Présentation générale de la démarche et des objectifs.
+
+- **Interopérabilité des données en géomatique** - Comprendre l’échange de données entre logiciels, formats SIG et environnements techniques.
+
+- **Sources de données en agence d'urbanisme** - Exemple des sources de données utilisées à l’AUDC de Châlons-en Champagne
+
+- *D’autres rubriques seront ajoutées progressivement : Base de données, GDAL, télédétection, traitements Python, métadonnées, etc.*
+
