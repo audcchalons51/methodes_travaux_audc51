@@ -112,11 +112,6 @@ resultat = array_3d[:, 1:3, 1]
 print (resultat)
 ```
 
-<figure>
-<img src="attachment:img/p410/arr3d.png" alt="Vision 3D d’un tableau" />
-<figcaption aria-hidden="true">Vision 3D d’un tableau</figcaption>
-</figure>
-
 En télédétection, une image satellite multispectrale est un tableau 3D :
 (nombre de bandes, hauteur, largeur).
 

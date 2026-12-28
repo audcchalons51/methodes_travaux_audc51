@@ -7,6 +7,9 @@ Toutes les tables de travail sont créées dans le schéma `pgrouting`.
 
 ## 1. Nettoyage préalable du schéma
 
+![chaine](images/pgrouting2_chaine.png)
+
+
 ```sql
 DROP TABLE if exists pgrouting.vertices ;
 DROP TABLE if exists pgrouting.voies ;
@@ -37,6 +40,9 @@ Quelques points importants :
 Une fois la table créée, une contrainte de clé primaire est ajoutée sur `id`, ce qui est requis par les fonctions de topologie de pgRouting (l'identifiant des arêtes doit être unique).
 
 ## 3. Correction du sens de tracé des géométries
+
+![sens](images/pgrouting2_sens.png)
+
 
 ```sql
 UPDATE pgrouting.voies
@@ -93,6 +99,9 @@ Cette instruction ajoute à la table `pgrouting.voies` les colonnes attendues pa
 
 ## 6. Renseignement des identifiants source et target
 
+![topologie](images/pgrouting2_topologie.png)
+
+
 ```sql
 /* -- set the source information */
 UPDATE pgrouting.voies AS e
@@ -146,6 +155,9 @@ Cette instruction traduit l'attribut métier `sens_de_circulation` en un code st
 Cette colonne `direction` est calculée et disponible, mais elle n'est pas exploitée par l'appel à `pgr_dijkstra` réalisé plus loin, puisque celui-ci est lancé en mode non orienté (`directed = false`). Pour que le sens unique soit réellement pris en compte dans le calcul d'itinéraire, il faudrait soit appeler `pgr_dijkstra` avec `directed = true` (en s'assurant que les colonnes `source`/`target` reflètent correctement le sens autorisé), soit filtrer/dupliquer les arêtes en fonction de cette colonne `direction`.
 
 ## 9. Calcul d'un itinéraire avec pgr_dijkstra
+
+![dijkstra](images/pgrouting2_dijkstra.png)
+
 
 ```sql
 SELECT *
@@ -234,6 +246,9 @@ WHERE ST_Intersects(v.geom, m.rast);
 Cette requête permet de quantifier l'itinéraire calculé : elle récupère la liste des arêtes parcourues via `pgr_dijkstra`, les relie à la table `pgrouting.voies` (jointure sur `d.edge = v.id`), puis additionne la colonne `cost` de chaque tronçon. Le coût ayant été défini comme la longueur géométrique de chaque tronçon, le résultat `longueur_totale` correspond à la distance totale du trajet, exprimée dans l'unité du système de coordonnées de la couche (en mètres si la projection est métrique).
 
 ### 12.3 Calcul de la pente
+
+![pente](images/pgrouting2_pente.png)
+
 
 La couche `voies` ne comportant pas d'attribut de pente, on l'estime en croisant le trajet avec la couche raster `mnt_lidar` du schéma `mnt_raster`, qui fournit l'altitude du terrain en tout point du réseau routier.
 
@@ -784,15 +799,14 @@ SELECT * FROM pgrouting.v_chemin;
 
 ### 12.6 Modeleur graphique de QGIS
 
+![modeleur](images/pgrouting2_modeleur.png)
+
+
 Ce modèle QGIS permet de calculer un itinéraire entre un point de départ et un point d’arrivée en utilisant une base de données PostgreSQL avec l’extension pgRouting. L’utilisateur saisit soit des coordonnées (X/Y), soit directement des points géographiques en entrée du modèle. Ces informations sont ensuite transmises à une requête SQL qui appelle une fonction de calcul de trajet dans la base de données. La fonction détermine le chemin le plus court sur le réseau routier et retourne le résultat sous forme géométrique. Le modèle automatise ainsi le calcul d’itinéraire et facilite son utilisation dans QGIS.
 
 - ***En entrée, les coordonnées de départ et d’arrivée :***
 
-<img width="641" height="320" alt="1" src="https://github.com/user-attachments/assets/f314457d-e8a4-421d-9e03-e5d4e842aabb" />
-
 - ***Algorithme “Postgresql executer SQL”:***
-
-<img width="601" height="447" alt="2" src="https://github.com/user-attachments/assets/78f1afd6-1203-4193-8130-0247beecb5cd" />
 
 ```sql
 'SELECT  pgrouting.calcul_trajet(' || @x_de_dpart  || ',' || @y_de_dpart  || ','  ||   @x_arrivee|| ','  ||  @y_arrivee || ',false);'
@@ -801,16 +815,11 @@ Ce modèle QGIS permet de calculer un itinéraire entre un point de départ et u
 
 - ***Amelioration du modèle:***
 
-<img width="371" height="224" alt="3" src="https://github.com/user-attachments/assets/7b0da4db-3017-46dc-b07e-d7801c5000bd" />
-
-
 ```sql
 'SELECT  pgrouting.calcul_trajet(' ||  @xy_depart   || ',' ||  @xy_arrivee  ||  ',false);'
 ```
 
 - ***Encore mieux !***
-
-<img width="636" height="226" alt="4" src="https://github.com/user-attachments/assets/7b851c96-35ae-48aa-8b72-f5167b2fc594" />
 
 ```sql
 'SELECT  pgrouting.calcul_trajet(' ||    rtrim( @point_depart,'[EPSG:2154]') || ',' ||    rtrim( @point_arrivee,'[EPSG:2154]')   ||  ',false);'
@@ -891,6 +900,9 @@ $func$;
 ```
 
 - ***Ajout de vertices pour le point de départ et le point d’arrivée à la table des voies et recalcul de la topologie***
+
+![raccordement](images/pgrouting2_raccordement.png)
+
 
 L’ajout de segments via la fonction pgr_findCloseEdges permet de connecter directement les points de départ et d’arrivée au réseau routier. En effet, les coordonnées fournies ne coïncident pas toujours exactement avec un sommet existant du graphe, ce qui peut empêcher le calcul d’un itinéraire.
 En insérant automatiquement des tronçons proches de ces points, on garantit leur intégration dans le réseau et on améliore la connectivité globale.

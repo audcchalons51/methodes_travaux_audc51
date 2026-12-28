@@ -29,7 +29,7 @@ Sur AlwaysData, tout ce qui est déposé dans le dossier `www/` est directement 
 http://VOTRE_COMPTE.alwaysdata.net/
 ```
 
-<img width="1919" height="919" alt="2" src="https://github.com/user-attachments/assets/60ed4fd1-70a6-4b75-b367-539ad4e2b440" />
+![acces_web](images/acces_web.png)
 
 Exemple pour ce tutoriel :
 
@@ -49,7 +49,7 @@ www/
 ├── index.html
 ```
 
-<img width="1917" height="1029" alt="1" src="https://github.com/user-attachments/assets/86649424-462d-46a3-a9fb-6a67937850a8" />
+![arborescence](images/arborescence.png)
 
 > ⚠️ **Règle d'or à retenir** : tous les chemins utilisés dans vos fichiers HTML/JS (`src="..."`, `url:'...'`) sont **relatifs à l'emplacement du fichier HTML qui les utilise**, pas à la racine du site. Si votre page est dans `site_temporel/ol/`, un chemin `images/regions.png` cherchera un dossier `images` **à l'intérieur de** `ol/`, pas ailleurs. Pour remonter d'un niveau, on utilise `../`.
 
@@ -396,6 +396,8 @@ Le navigateur ne peut pas interroger directement une base PostgreSQL/PostGIS : i
 
 ### 6.1 Principe général
 
+![architecture](images/architecture.png)
+
 ```
 Navigateur (OpenLayers)  --requête HTTP-->  Fichier PHP  --requête SQL-->  Base PostGIS
 Navigateur (OpenLayers)  <--réponse GeoJSON--  Fichier PHP  <--résultat--  Base PostGIS
@@ -626,6 +628,8 @@ donnees_batiments.on('featuresloaderror', function(){
 Au lieu d'un style fixe, on peut passer une **fonction** à la propriété `style` d'une couche vectorielle : elle est appelée pour chaque entité et doit retourner un `ol.style.Style`.
 
 ### 7.1 Symbologie graduée (dégradé selon une valeur numérique)
+
+![symbologie](images/symbologie.png)
 
 Exemple : colorer les bâtiments selon leur surface (`sup_m2`), du plus clair (petit) au plus foncé (grand) :
 
@@ -1325,7 +1329,7 @@ document.getElementById('bouton_geoloc').addEventListener('click', function(){
 </html>
 ```
 
-<img width="1917" height="991" alt="3" src="https://github.com/user-attachments/assets/4daa59a5-f9d3-4d9d-bdab-fe7d1848d094" />
+![carte_finale](images/carte_finale.png)
 
 ---
 
