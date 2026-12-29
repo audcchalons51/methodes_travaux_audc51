@@ -1,7 +1,9 @@
 
 # Méthodologie d’automatisation de cartes thématiques
 
-![Illustration 2](images/carto_diag_01.png)
+<p align="center">
+  <img src="images/carto_diag_01.png" alt="Illustration 2">
+</p>
 
 ---
 [🔗  Documentation QGIS](https://docs.qgis.org/3.40/en/docs/about/preamble.html)  
