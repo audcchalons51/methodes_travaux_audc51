@@ -1,91 +1,86 @@
-# Quelques sources de données intéressantes (France)
----
+# Sources de données pour le diagnostic territorial (France, Grand Est, Marne)
 
-### Liens vers les sources favorites: 
+Cette page recense les sources utiles aux analyses territoriales et aux cartes SIG : contenu, usages et liens d’accès.
 
-[Statistiques locales (INSEE)](https://statistiques-locales.insee.fr/#c=home )  
+## Portails généraux
 
-[Observatoire des territoires (ANCT)](https://www.observatoire-des-territoires.gouv.fr/outils/cartographie-interactive/#c=home)  
+| Portail | Utilité |
+|---|---|
+| [data.gouv.fr](https://www.data.gouv.fr/) | Données publiques ouvertes (CSV, SHP, GeoPackage, API) |
+| [Statistiques locales (INSEE)](https://statistiques-locales.insee.fr/) | Indicateurs cartographiés par territoire |
+| [Observatoire des territoires (ANCT)](https://www.observatoire-des-territoires.gouv.fr/) | Indicateurs et cartographie interactive |
+| [cartes.gouv.fr](https://cartes.gouv.fr/rechercher-une-donnee/search) | Catalogue de données et de services géographiques |
+| [DataGrandEst](https://www.datagrandest.fr/) | Données géographiques régionales |
 
-[Catalogue de données et de services (IGN BDTopo)](https://cartes.gouv.fr/rechercher-une-donnee/search)  
+## Population, économie et équipements
 
-### 1. INSEE - Institut National de la Statistique et des Études Économiques
-Sources mobilisées :
-- Données de **population** (effectifs, âge, indices de vieillissement/jeunesse, évolution).
-- **Revenu médian** et niveaux de vie (FiLoSoFi).
-- **Flux de population** :
-  - Déplacements **domicile–travail**.
-  - Mobilités **résidentielles**.
-- Indicateurs socio-économiques : emploi, chômage, ménages, catégories sociales.
+### INSEE
 
-### 2. SITADEL - Données sur la construction et le logement
-Données utilisées :
-- **Permis de construire**.
-- **Achèvements** de logements et de locaux.
-- Informations détaillées sur :
-  - Type de logement (individuel / collectif).
-  - Nombre de logements créés ou démolis.
-  - Surfaces de plancher.
-  - Maîtrise d’ouvrage (publique / privée).
-  - Suivi des dynamiques à l’échelle commune, EPCI, département, région.
+- [Recensement et statistiques](https://www.insee.fr/fr/statistiques) : population, âge, évolution, emploi, chômage, ménages et catégories sociales.
+- [Revenus et pauvreté (FiLoSoFi)](https://www.insee.fr/fr/metadonnees/source/serie/s1172) : revenu médian et niveaux de vie.
+- Flux [domicile–travail et résidentiels](https://www.insee.fr/fr/statistiques) : rechercher « mobilités professionnelles » ou « migrations résidentielles ».
 
-### 3. BPE - Base Permanente des Équipements (INSEE)
-Types d’équipements analysés :
-- **Santé** : médecins, pharmacies, hôpitaux.
-- **Éducation** : écoles, collèges, lycées.
-- **Sports & loisirs** : stades, gymnases, complexes sportifs.
-- **Culture** : bibliothèques, musées.
-- **Commerces & services** : alimentation, services administratifs.
+### Base permanente des équipements (BPE)
 
-### 4. Grand Est Mobilité
-Données utilisées pour :
-- **Flux de déplacements** à l’échelle des **EPCI du Grand Est**.
-- Matrices origine–destination.
-- Déplacements domicile–travail, études, loisirs.
-- Analyse des mobilités et de l’intermodalité.
+[Accéder à la BPE](https://www.insee.fr/fr/metadonnees/source/serie/s1161) : santé, éducation, sports, loisirs, culture, commerces et services.
 
-### 5. IGN - Géoservices
-Données vectorielles de référence :
-- **Limites administratives** :
-  - Communes, EPCI, départements, région.
-- **Réseaux de transport** :
-  - Routes, voies ferrées, gares, points d’arrêt.
-- **Toponymie** et éléments ponctuels :
-  - Villes, bourgs, lieux-dits.
-- Données pour analyses SIG et cartographies.
-- **Ortho-photos et MNT**
+## Logement, construction et énergie
 
-### 6. Enseignement supérieur - Partenaires universitaires
-Données récupérées auprès d'universités :
-- **Effectifs étudiants** (filière, site).
-- **Alternants**.
-- **Évolutions annuelles** des inscriptions.
-- Parfois : réussite, insertion professionnelle.
-- **Données isochrones générées à partir du plugin fourni**
+### Sitadel (SDES)
 
-### 7. DREAL / Data.gouv
-Pour les données sur les diagnostics et la précarité énergétique (CSV et SHP)
+- [Permis de construire et autorisations d’urbanisme](https://www.statistiques.developpement-durable.gouv.fr/donnees-des-permis-de-construire-et-autres-autorisations-durbanisme) : logements et locaux, type, surfaces, maîtrise d’ouvrage.
+- [Méthodologie Sitadel](https://www.statistiques.developpement-durable.gouv.fr/la-base-de-donnees-sitadel-methodologie) : à lire avant d’interpréter les mises en chantier et achèvements.
 
-### 8. Atmo GE
-Pour la qualité de l'air
+### Diagnostics et précarité énergétique
 
-### 9. DDT51
-- Plans situation dispositifs de production énergétique : éolien, photovoltaïque, méthanisation  
-- Plans des risques naturels  
-- Plans des risques technologiques
+- [Données de l’ADEME](https://data.ademe.fr/) : diagnostics de performance énergétique (DPE).
+- [Observatoire national de la précarité énergétique](https://onpe.org/) : indicateurs et études.
+- [DREAL Grand Est](https://www.grand-est.developpement-durable.gouv.fr/) : données et publications régionales.
 
-### Tableau synthétique des sources de données 
+## Mobilités et accessibilité
 
-| Source | Type de données | Exemples | Usages principaux |
-|--------|------------------|----------|-------------------|
-| INSEE | Démographie, économie, mobilités | Population, revenus, flux domicile–travail | Portraits de territoires, analyses socio-économiques |
-| SITADEL | Construction, habitat | Permis de construire, achèvements, typologie | Suivi de la construction, PLUi, SCOT |
-| BPE | Équipements et services | Santé, sports, éducation, culture | Accessibilité, diagnostic territorial |
-| Grand Est Mobilité | Mobilités, déplacements | Matrices O/D, flux inter-EPCI | Études de mobilité, intermodalité |
-| IGN (Géoservices) | Données SIG | BD TOPO, limites admin., routes, ortho-photos | Cartographie, analyse spatiale |
-| Enseignement supérieur | Données universitaires | Effectifs, alternants, évolutions, isochrones | Analyse des formations et de l’attractivité |
-| DREAL / Data.gouv | Énergie, précarité | Diagnostics, CSV/SHP | Transition énergétique, observatoires |
-| ATMO GE | Environnement | Qualité de l’air, polluants | Santé-environnement, suivi atmosphérique |
-| DDT51 | Risques & énergie | Risques naturels, technologiques, éolien/PV | Planification, prévention des risques |
+- [Fluo Grand Est](https://www.fluo.grandest.fr/) : offre de transport régionale.
+- [Données Fluo Grand Est](https://www.data.gouv.fr/organizations/fluo-grand-est/datasets) : jeux de données de transport.
+- [transport.data.gouv.fr, région Grand Est](https://transport.data.gouv.fr/datasets/region/44) : GTFS, NeTEx, vélos et autopartage.
+- [Flux domicile–travail et domicile–études (INSEE)](https://www.insee.fr/fr/statistiques) : matrices origine–destination.
+- [Géoplateforme IGN](https://geoservices.ign.fr/) : services d’itinéraire et d’isochrones.
 
+## Référentiels géographiques (IGN)
 
+- [ADMIN EXPRESS](https://cartes.gouv.fr/catalogue/dataset/IGNF_ADMIN-EXPRESS) : communes, EPCI, départements et régions.
+- [BD TOPO](https://geoservices.ign.fr/bdtopo) : routes, voies ferrées, bâtiments et toponymie.
+- [BD ORTHO](https://geoservices.ign.fr/bdortho) : orthophotographies.
+- [RGE ALTI](https://geoservices.ign.fr/rgealti) : modèles numériques de terrain.
+
+## Enseignement supérieur
+
+- [Open data de l’Enseignement supérieur et de la Recherche](https://data.enseignementsup-recherche.gouv.fr/) : effectifs par filière et établissement, évolutions, insertion.
+- Partenaires universitaires : alternants, sites de formation et réussite (données transmises sur demande).
+
+## Environnement et risques
+
+### ATMO Grand Est (qualité de l’air)
+
+- [Site d’ATMO Grand Est](https://www.atmo-grandest.eu/)
+- [Jeux de données ATMO Grand Est](https://www.data.gouv.fr/organizations/atmo-grand-est/datasets)
+
+### DDT de la Marne et risques
+
+- [Services de l’État dans la Marne](https://www.marne.gouv.fr/) : plans et documents de la DDT 51.
+- [Géorisques](https://www.georisques.gouv.fr/) : risques naturels et technologiques.
+- [Portail cartographique des énergies renouvelables](https://geoservices.ign.fr/portail-cartographique-enr) : éolien, photovoltaïque, méthanisation.
+
+## Tableau de synthèse
+
+| Source | Données | Usages |
+|---|---|---|
+| [INSEE](https://www.insee.fr/) | Démographie, revenus, flux, équipements | Portraits de territoire |
+| [Sitadel](https://www.statistiques.developpement-durable.gouv.fr/donnees-des-permis-de-construire-et-autres-autorisations-durbanisme) | Construction et habitat | PLUi, SCoT |
+| [Fluo Grand Est](https://www.fluo.grandest.fr/) | Transport | Mobilité, intermodalité |
+| [IGN](https://geoservices.ign.fr/) | Données SIG, images, altimétrie | Cartographie, analyse spatiale |
+| [Enseignement supérieur](https://data.enseignementsup-recherche.gouv.fr/) | Effectifs et formations | Attractivité du territoire |
+| [ADEME](https://data.ademe.fr/) | DPE | Transition énergétique |
+| [ATMO Grand Est](https://www.atmo-grandest.eu/) | Qualité de l’air | Santé-environnement |
+| [Géorisques](https://www.georisques.gouv.fr/) et [DDT 51](https://www.marne.gouv.fr/) | Risques et aménagement | Prévention, planification |
+
+> **Bonnes pratiques :** pour chaque donnée utilisée, noter la source, le millésime, la date de téléchargement, la licence et l’échelle géographique.
