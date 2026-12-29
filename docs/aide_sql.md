@@ -31,7 +31,7 @@ Elle a été **réorganisée** pour suivre un fil logique : comprendre les notio
 
 ### Ma démarche pour écrire une requête spatiale
 
-<img width="1920" height="660" alt="sql_demarche" src="/images/1f9ac1a9-e4ea-4905-830e-8b4bf1233a5a.png" />
+![sql_demarche](images/1f9ac1a9-e4ea-4905-830e-8b4bf1233a5a.png)
 
 *Les six étapes à suivre pour une requête fiable. Les sections 3, 15 et 21 détaillent chacune d'elles.*
 
@@ -143,7 +143,7 @@ Une règle simple permet de s'y retrouver :
 
 ### 2.1 Relations spatiales (vrai / faux)
 
-<img width="1920" height="1380" alt="sql_relations_spatiales" src="/images/cbcbd5fc-e812-4d2c-a0bf-94d701ac600a.png" />
+![sql_relations_spatiales](images/cbcbd5fc-e812-4d2c-a0bf-94d701ac600a.png)
 
 *Les relations spatiales renvoient VRAI ou FAUX. A est en rose, B en bleu.*
 
@@ -160,7 +160,7 @@ Une règle simple permet de s'y retrouver :
 
 ### 2.2 Géotraitements (nouvelle géométrie)
 
-<img width="1920" height="1344" alt="sql_geotraitements" src="/images/63d93bde-d364-43a8-bb44-bb11de43ea40.png" />
+![sql_geotraitements](images/63d93bde-d364-43a8-bb44-bb11de43ea40.png)
 
 *Les géotraitements renvoient une nouvelle géométrie.*
 
@@ -983,7 +983,7 @@ SELECT pg_size_pretty(pg_database_size(current_database())) AS taille_base;
 ---
 ## 16. Droits, rôles et groupes
 
-<img width="1920" height="1120" alt="sql_roles_droits" src="/images/313a22b1-0d39-4c7a-8257-676ec862472f.png" />
+![sql_roles_droits](images/313a22b1-0d39-4c7a-8257-676ec862472f.png)
 
 *Les droits sont donnés aux groupes, et les utilisateurs rejoignent les groupes dont ils ont besoin.*
 
@@ -1231,7 +1231,7 @@ host    mabase  lea          10.0.0.15/32       scram-sha-256
 
 ## 17. Sauvegarder et restaurer une base PostgreSQL
 
-<img width="1920" height="800" alt="sql_sauvegarde" src="/images/31ace920-c1ad-48a9-88f9-2f63670caa23.png" />
+![sql_sauvegarde](images/31ace920-c1ad-48a9-88f9-2f63670caa23.png)
 
 *Le circuit complet : on sauvegarde, on conserve plusieurs copies, et on teste régulièrement la restauration.*
 
