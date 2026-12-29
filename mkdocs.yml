@@ -21,7 +21,6 @@ nav:
   - "GeoServer et diffusion de flux": GeoServer_QGIS_notes.md
   #- "Page web avec OpenLayers": openlayer_alwaysdata.md
   #- "Page web avec OpenLayers « ajout de points »": openlayer_alwaysdata_dessin.md
-  - "ETL QGIS interactif": etl/index.html
   #- "Automatisation de l'exécution d'un projet FME": automatisaion_fme.md
   - "Cartographie avec RStudio": rstudio_geomatique.md
   # - Manipulation de données avec les commandes GDAL: GDAL_Ubuntu.md
@@ -33,6 +32,7 @@ nav:
   # (garde ici tes autres lignes commentées "Initiation à Python 2 à 15")
   - "Interopérabilité des données en géomatique": Interoperabilite.md
   - "Exemples de sources de données": Readme.md
+  - "ETL QGIS interactif": etl/index.html
   - "Carte du Pays de Châlons-en-Champagne": carte_web.html
 
 extra_css:
