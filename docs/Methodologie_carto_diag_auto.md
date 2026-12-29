@@ -2,7 +2,7 @@
 # Méthodologie d’automatisation de cartes thématiques
 
 <p align="center">
-  <img src="images/carto_diag_01.png" alt="Illustration 2">
+  <img src="../images/carto_diag_01.png" alt="Illustration 2" width="600">
 </p>
 
 ---
