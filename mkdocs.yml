@@ -9,8 +9,6 @@ theme:
 
 nav:
   - "Accueil": index.md
-  - EDC A2 - Mise en place de base de données géographique PMR: etude_cas_bdd.md
-  - EDC A3 - Exploitation des données d'accessibilité PMR: documentation_accessibilite_pmr.md
   - "Automatisation de cartes thématiques dans QGIS": Methodologie_carto_diag_auto.md
   - "Mise en place de Lizmap": lizmap.md
   - Comment utiliser Lizmap ? : formation-lizmap.md
@@ -33,6 +31,8 @@ nav:
   # (garde ici tes autres lignes commentées "Initiation à Python 2 à 15")
   - "Interopérabilité des données en géomatique": Interoperabilite.md
   - "Exemples de sources de données": Readme.md
+  - EDC A2 - Mise en place de base de données géographique PMR: etude_cas_bdd.md
+  - EDC A3 - Exploitation des données d'accessibilité PMR: documentation_accessibilite_pmr.md
   - "ETL QGIS interactif": etl/index.html
   - "Carte du Pays de Châlons-en-Champagne": carte_web.html
 
