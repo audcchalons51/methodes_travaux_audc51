@@ -6,7 +6,7 @@
 </p>
 
 ---
-[🔗  Documentation QGIS](https://docs.qgis.org/3.40/en/docs/about/preamble.html)  
+[🔗  Documentation QGIS](https://docs.qgis.org/3.44/en/genindex.html)  
 
 ## Introduction
 
