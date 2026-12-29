@@ -1,25 +1,6 @@
-<style>
-.slideshow { position: relative; width: 100%; aspect-ratio: 1200 / 330; overflow: hidden; }
-.slideshow img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: fondu 15s infinite; }
-.slideshow img:nth-child(1) { animation-delay: 0s; }
-.slideshow img:nth-child(2) { animation-delay: 5s; }
-.slideshow img:nth-child(3) { animation-delay: 10s; }
-@keyframes fondu {
-  0%   { opacity: 0; }
-  6%   { opacity: 1; }
-  33%  { opacity: 1; }
-  39%  { opacity: 0; }
-  100% { opacity: 0; }
-}
-</style>
+![Toute la géomatique à l’AUDC 51](images/page_de_garde.png)
 
-<div class="slideshow">
-  <img src="assets/banniere1.png" alt="Expertise technique">
-  <img src="assets/banniere2.png" alt="Cartographie et analyse spatiale">
-  <img src="assets/banniere3.png" alt="Webmapping et serveurs">
-</div>
-
-<h1 align="center">Toute la géomatique en un seul endroit : guides, méthodes et retours d'expérience.</h1>
+# Accueil
 
 ---
 
