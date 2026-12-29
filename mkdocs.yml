@@ -9,7 +9,8 @@ theme:
 
 nav:
   - "Accueil": index.md
-  #- "Mise en place d'une base de données géographique": etude_cas_bdd.md
+  - EDC A2 - Mise en place de base de données géographique PMR: etude_cas_bdd.md
+  - EDC A3 - Exploitation des données d'accessibilité PMR: documentation_accessibilite_pmr.md
   - "Automatisation de cartes thématiques dans QGIS": Methodologie_carto_diag_auto.md
   - "Mise en place de Lizmap": lizmap.md
   - Comment utiliser Lizmap ? : formation-lizmap.md
