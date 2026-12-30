@@ -9,6 +9,7 @@ theme:
 
 nav:
   - "Accueil": index.md
+  - "Modèle de données SIG": mcd_audc51.html
   - "Automatisation de cartes thématiques dans QGIS": Methodologie_carto_diag_auto.md
   - "Mise en place de Lizmap": lizmap.md
   - Comment utiliser Lizmap ? : formation-lizmap.md
