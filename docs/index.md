@@ -30,13 +30,9 @@ Il a été conçu pour offrir un cadre clair, structuré et facilement accessibl
 
 **Autres sites:**
 
-[🔗 LinkedIn](https://www.linkedin.com/in/abdouguene/ )  
+[🔗 Site officiel AUDC51](https://www.audc51.org/)  
 
-[🔗 RPubs](https://rpubs.com/abdou96 )  
-
-[🔗 Partage de données avec Chalons 360](https://audc-portail-donnees-supabase.onrender.com)  
-
-[🔗 Hackathon 2026 - Groupe D Toulouse](https://abdou123-guene.github.io/hackathon_portail/)  
+[🔗 Page LinkedIn](https://www.linkedin.com/company/agence-d-urbanisme-de-ch%C3%A2lons-en-champagne-audc/posts/)  
 
 ## Queleques contenus disponibles
 
