@@ -34,6 +34,8 @@ Il a été conçu pour offrir un cadre clair, structuré et facilement accessibl
 
 [🔗 Page LinkedIn](https://www.linkedin.com/company/agence-d-urbanisme-de-ch%C3%A2lons-en-champagne-audc/posts/)  
 
+[🔗 Veille géomatique AUDC 51](https://audcchalons51.github.io/veille_audc51/) 
+
 ## Queleques contenus disponibles
 
 Le site s’organise en différentes thématiques essentielles :
